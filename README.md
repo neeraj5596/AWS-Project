@@ -1,3 +1,12 @@
+Designed and implemented a highly available 3-tier web application architecture on AWS using VPC, EC2, RDS and S3.
+Configured public and private subnets with security groups to isolate Web, Application and Database tiers.
+Hosted application code in Amazon S3 and deployed it to EC2 instances using IAM roles for secure access.
+Configured Node.js application servers and managed application processes using PM2.
+Deployed MySQL database on Amazon RDS and configured connectivity from application servers in private subnets.
+Implemented internal and external load balancers to distribute traffic between web and application tiers.
+Configured Nginx as a reverse proxy to route API requests from the web tier to the application tier.
+Implemented high availability and fault tolerance using load balancing across application components.
+
 
 
 ## Architecture Overview
